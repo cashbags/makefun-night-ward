@@ -45,9 +45,10 @@ pigeon sleep-app line (820239), the heron line (653171), and the
 hire-an-agent line (552745). Under criterion 1 every game pitch beats
 all five, since none of them pitches a game — so the round-robin among
 the twelve decided the pick. NIGHT WARD went 10–1, tied with ROOT
-CANAL (10–1) and ahead of RUSH HOUR (9–2) and THE QUEUE (8–3); it
+CANAL (10–1) and ahead of RUSH HOUR (9–2) and THE QUEUE (9–2); it
 won the head-to-head against ROOT CANAL on brevity (106 vs 131
-characters). Full table in BUILD-REPORT.md.
+characters), and THE QUEUE beat RUSH HOUR head-to-head. Full table in
+BUILD-REPORT.md.
 
 ## The program
 
